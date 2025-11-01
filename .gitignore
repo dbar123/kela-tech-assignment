@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyTest cache
+.pytest_cache/
+
+# OS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Virtual environments
+venv/
+env*/
+
+# Output files
+results/
+*.txt~
+
+# Environment variables
+.env

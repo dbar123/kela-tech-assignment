@@ -1,0 +1,5 @@
+{
+  "target_url": "https://www.google.com",
+  "validation_string": "google",
+  "output_file": "url.txt"
+}
